@@ -1,0 +1,10 @@
+boto3
+pymupdf4llm
+pymupdf
+python-dotenv
+temporalio
+openai
+json-repair
+reportlab
+fastapi
+uvicorn

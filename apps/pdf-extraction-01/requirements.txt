@@ -1,0 +1,8 @@
+boto3==1.26.100
+pymupdf==1.22.5
+temporalio
+python-dotenv
+json-repair
+openai
+pymupdf4llm
+pymupdf
